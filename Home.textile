@@ -3,6 +3,8 @@ h2. Description
 The gis-distance library allows you to calculate geographic distance between
 two points using the formula of your choice.
 
+[As of version 1.0.0 only the Haversine formula is supported. More to be added!]
+
 h2. Installation
 
 gem install gis-distance

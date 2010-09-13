@@ -25,4 +25,4 @@ Artistic 2.0
 h2. Authors
 
 * Daniel Berger
-* Ardith Faulkner
+* Ardith Falkner

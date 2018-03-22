@@ -21,6 +21,9 @@ gis = GIS::Distance.new(40.47, 73.58, 34.3, 118.15)
 gis.formula = 'haversine'
 gis.formula = 'cosines'
 
+# Modify the Earth's radius, within reason
+gis.radius = 6367.45 # default
+
 p gis.distance    # Kilometers
 p gis.distance.mi # Miles
 </pre>

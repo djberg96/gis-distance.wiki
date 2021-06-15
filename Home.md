@@ -1,17 +1,16 @@
-h2. Description
+## Description
 
 The gis-distance library allows you to calculate geographic distance between
 two points using the formula of your choice.
 
 As of version 1.0.2 you have your choice of either the Haversine formula or the Law of cosines.
 
-h2. Installation
+## Installation
 
-gem install gis-distance
+`gem install gis-distance`
 
-h2. Synopsis
-
-<pre>
+## Synopsis
+```ruby
 require 'gis/distance'
 
 # New York to Los Angeles
@@ -26,12 +25,12 @@ gis.radius = 6367.45 # default
 
 p gis.distance    # Kilometers
 p gis.distance.mi # Miles
-</pre>
-h2. License
+```
+
+## License
 
 Artistic 2.0
 
-h2. Authors
-
+## Authors
 * Daniel Berger
 * Ardith Falkner

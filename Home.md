@@ -29,7 +29,7 @@ p gis.distance.mi # Miles
 
 ## License
 
-Artistic 2.0
+Artistic-2.0
 
 ## Authors
 * Daniel Berger
